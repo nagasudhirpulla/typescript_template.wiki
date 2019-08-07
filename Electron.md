@@ -17,3 +17,5 @@ npm install @types/electron --save-dev
 electron-react-typescript-webpack example - https://github.com/jmc420/javascript_examples/blob/master/electron-react-typescript-webpack/package.json
 
 complete guide to build an electron app - https://medium.com/how-to-electron/a-complete-guide-to-packaging-your-electron-app-1bdc717d739f
+
+using electron-forge to create installer - https://www.electronforge.io/config/makers/squirrel.windows
