@@ -8,6 +8,8 @@ npm install electron-builder --save-dev
 
 npm install electron-packager --save-dev
 
+npm install electron-prebuilt --save-dev
+
 typings install dt~electron --save --global
 
 npm install @types/electron --save-dev
