@@ -12,6 +12,8 @@ npm install electron-prebuilt --save-dev
 
 typings install dt~electron --save --global
 
+typings install dt~core-js --save --global
+
 npm install @types/electron --save-dev
 
 electron-react-typescript-webpack example - https://github.com/jmc420/javascript_examples/blob/master/electron-react-typescript-webpack/package.json
